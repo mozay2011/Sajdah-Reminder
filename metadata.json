@@ -1,0 +1,6 @@
+{
+  "name": "Sajdah Reminder",
+  "description": "Minimalist Islamic prayer times application calculating local Salah times, live countdowns, Qibla compass direction, Hijri date, customizable calculation methods & Madhabs, and adhan alerts.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
